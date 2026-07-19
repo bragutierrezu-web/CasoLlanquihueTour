@@ -1,0 +1,2 @@
+Tour Volcan Osorno;Puerto Varas;09:00;45000;Tour 1
+Paseo Lacustre Frutillar;Frutillar;11:30;35000;Tour 2

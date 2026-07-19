@@ -1,0 +1,1 @@
+Juan;Perez;12345678-9;25;Región de Los Lagos;Puerto Montt;Puerto Montt;Calle Los Alerces;1020;VIP;3;Ninguna
